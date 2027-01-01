@@ -1,0 +1,6 @@
+OWNER_NOTES.md
+source/build/
+__pycache__/
+*.pyc
+.claude/
+*.zip
